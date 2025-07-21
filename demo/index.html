@@ -1,48 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Document</title>
-</head>
+  <body>
+    <div id="app"></div>
+    <!-- Include the local build -->
+    <script src="../build/index.js"></script>
 
-<body>
-  <div id="app"></div>
-  <!-- Include the UMD bundle -->
-  <script src="https://unpkg.com/csv-import-js@latest/index.js"></script>
+    <script>
+      const template = {
+        columns: [
+          {
+            name: "First Name",
+            key: "first_name",
+            required: true,
+            description: "The first name of the user",
+            suggested_mappings: ["first", "mame"],
+          },
+          {
+            name: "Last Name",
+            suggested_mappings: ["last"],
+          },
+          {
+            name: "Email",
+            required: true,
+            description: "The email of the user",
+          },
+          {
+            name: "SKU Description",
+            key: "sku_description",
+            multiple: true,
+            combiner: (values) => values.filter(v => v && v.trim()).join(" - "),
+            description: "Combine multiple SKU-related columns",
+            suggested_mappings: ["sku", "product", "item"],
+          },
+          {
+            name: "Full Name",
+            key: "full_name",
+            multiple: true,
+            description: "Combine name-related columns",
+            suggested_mappings: ["name", "fullname"],
+          },
+        ],
+      };
 
-  <script>
-    const template = {
-      columns: [
-        {
-          name: "First Name",
-          key: "first_name",
-          required: true,
-          description: "The first name of the user",
-          suggested_mappings: ["first", "mame"],
+      const domElement = document.getElementById("app");
+
+      const importer = CSVImporter.createCSVImporter({
+        domElement,
+        isModal: false,
+        darkMode: true,
+        template: template,
+        onComplete: (data) => {
+          console.log("Multi-column mapping results:", data);
+          alert(`Import completed! ${data.num_rows} rows, ${data.num_columns} columns. Check console for details.`);
         },
-        {
-          name: "Last Name",
-          suggested_mappings: ["last"],
-        },
-        {
-          name: "Email",
-          required: true,
-          description: "The email of the user",
-        },
-      ],
-    };
-
-    const domElement = document.getElementById("app");
-
-    const importer = CSVImporter.createCSVImporter({
-      // domElement,
-      isModal: false,
-      darkMode: true,
-      template: template
-    })
-  </script>
-</body>
-
+      });
+    </script>
+  </body>
 </html>

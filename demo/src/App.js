@@ -21,6 +21,21 @@ function App() {
         required: true,
         description: "The email of the user",
       },
+      {
+        name: "SKU Description",
+        key: "sku_description",
+        multiple: true,
+        combiner: (values) => values.filter(v => v && v.trim()).join(" - "),
+        description: "Combine multiple SKU-related columns",
+        suggested_mappings: ["sku", "product", "item"],
+      },
+      {
+        name: "Full Name",
+        key: "full_name",
+        multiple: true,
+        description: "Combine name-related columns",
+        suggested_mappings: ["name", "fullname"],
+      },
     ],
   };
   const [isOpen, setIsOpen] = useState(false);
@@ -37,6 +52,10 @@ function App() {
         template={template}
         modalOnCloseTriggered={() => setIsOpen(false)}
         modalCloseOnOutsideClick={true}
+        onComplete={(data) => {
+          console.log("Multi-column mapping results:", data);
+          alert(`Import completed! ${data.num_rows} rows, ${data.num_columns} columns. Check console for details.`);
+        }}
       />
     </div>
   );
