@@ -8,7 +8,7 @@ export default function useCustomStyles(customStyles?: string) {
         Object.keys(parsedStyles).forEach((key) => {
           const root = document.documentElement;
           const value = parsedStyles?.[key as any];
-          root.style.setProperty("--" + key, value);
+          root.style.setProperty("--csv-" + key, value);
         });
       }
     }

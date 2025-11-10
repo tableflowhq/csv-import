@@ -1,4 +1,4 @@
-$radius: var(--border-radius-2);
+$radius: var(--csv-border-radius-2);
 $cellHeight: 44px;
 
 .table {
@@ -9,7 +9,7 @@ $cellHeight: 44px;
   border-collapse: collapse;
   border-spacing: 0;
   border-radius: $radius;
-  outline: 1px solid var(--color-border);
+  outline: 1px solid var(--csv-color-border);
   table-layout: fixed;
   overflow: hidden;
 
@@ -39,10 +39,10 @@ $cellHeight: 44px;
 
   .caption {
     display: table-caption;
-    border-bottom: 1px solid var(--color-border);
-    background-color: var(--color-background-modal);
-    padding: 0 var(--m-s);
-    border-radius: var(--border-radius-2) var(--border-radius-2) 0 0;
+    border-bottom: 1px solid var(--csv-color-border);
+    background-color: var(--csv-color-background-modal);
+    padding: 0 var(--csv-m-s);
+    border-radius: var(--csv-border-radius-2) var(--csv-border-radius-2) 0 0;
   }
 
   .thead {
@@ -50,9 +50,9 @@ $cellHeight: 44px;
       .td {
         font-weight: 400;
         white-space: nowrap;
-        padding: var(--m-xxxs) var(--m-s);
-        border-bottom: 1px solid var(--color-border);
-        color: var(--color-text-secondary);
+        padding: var(--csv-m-xxxs) var(--csv-m-s);
+        border-bottom: 1px solid var(--csv-color-border);
+        color: var(--csv-color-text-secondary);
 
         &:first-of-type {
           border-radius: $radius 0 0 0;
@@ -69,7 +69,7 @@ $cellHeight: 44px;
     .tr {
       .td {
         vertical-align: middle;
-        padding: var(--m-xxxs) var(--m-s);
+        padding: var(--csv-m-xxxs) var(--csv-m-s);
         font-weight: 400;
 
         & > span,
@@ -85,12 +85,12 @@ $cellHeight: 44px;
         }
 
         &.element {
-          padding: 0 var(--m-s);
+          padding: 0 var(--csv-m-s);
         }
       }
 
       &:hover {
-        box-shadow: 0 0 0 2px var(--color-border);
+        box-shadow: 0 0 0 2px var(--csv-color-border);
         position: relative;
       }
 
@@ -113,13 +113,13 @@ $cellHeight: 44px;
   }
 
   &.zebra {
-    background-color: var(--color-background-modal);
+    background-color: var(--csv-color-background-modal);
 
     .tbody {
       .tr {
         &:nth-child(odd) {
           .td {
-            background-color: var(--color-background);
+            background-color: var(--csv-color-background);
           }
         }
       }
@@ -127,20 +127,20 @@ $cellHeight: 44px;
   }
 
   &.dark {
-    background-color: var(--color-background);
+    background-color: var(--csv-color-background);
 
     .thead .tr .td {
-      background-color: var(--color-background-modal);
+      background-color: var(--csv-color-background-modal);
     }
   }
 
   &.light {
-    background-color: var(--color-background-modal);
+    background-color: var(--csv-color-background-modal);
   }
 
   &.transparent {
     .thead {
-      background-color: var(--color-background-modal);
+      background-color: var(--csv-color-background-modal);
     }
     .tbody {
       .tr {
@@ -162,13 +162,13 @@ $cellHeight: 44px;
         }
 
         &:first-of-type .td {
-          padding-top: var(--m-s);
-          height: calc(#{$cellHeight} + var(--m-s) - var(--m-xxxs));
+          padding-top: var(--csv-m-s);
+          height: calc(#{$cellHeight} + var(--csv-m-s) - var(--csv-m-xxxs));
         }
 
         &:last-of-type .td {
-          padding-bottom: var(--m-s);
-          height: calc(#{$cellHeight} + var(--m-s) - var(--m-xxxs));
+          padding-bottom: var(--csv-m-s);
+          height: calc(#{$cellHeight} + var(--csv-m-s) - var(--csv-m-xxxs));
         }
       }
     }

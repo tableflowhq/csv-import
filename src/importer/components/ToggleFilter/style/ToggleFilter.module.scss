@@ -1,7 +1,7 @@
 .toggleFilter {
     display: flex;
     align-items: center;
-    background-color: var(--color-input-background);
+    background-color: var(--csv-color-input-background);
     border-radius: 20px;
     overflow: hidden;
     min-height: 36px;
@@ -12,13 +12,13 @@
     cursor: pointer;
     
     &.selected {
-        background-color: var(--color-text-on-tertiary);
+        background-color: var(--csv-color-text-on-tertiary);
         border-radius: 20px;
         transition: background-color 0.2s, color 0.2s;
     }
 
     .defaultColor {
-        color: var(--color-text);
+        color: var(--csv-color-text);
     }
   }
   

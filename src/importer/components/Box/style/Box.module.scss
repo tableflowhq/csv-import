@@ -1,10 +1,10 @@
 .box {
     display: block;
     margin: 0 auto;
-    padding: var(--m);
-    background-color: var(--color-background-modal);
-    border-radius: var(--border-radius-5);
-    box-shadow: 0 0 20px var(--color-background-modal-shadow);
+    padding: var(--csv-m);
+    background-color: var(--csv-color-background-modal);
+    border-radius: var(--csv-border-radius-5);
+    box-shadow: 0 0 20px var(--csv-color-background-modal-shadow);
     max-width: 100%;
 
     &.fluid {
@@ -17,15 +17,15 @@
         max-width: 660px;
     }
     &.space-l {
-        padding: var(--m-l);
+        padding: var(--csv-m-l);
     }
     &.space-mid {
-        padding: var(--m);
+        padding: var(--csv-m);
     }
     &.space-none {
         padding: 0;
     }
     &.bg-shade {
-        background-color: var(--color-background-modal-shade);
+        background-color: var(--csv-color-background-modal-shade);
     }
 }

@@ -33,11 +33,11 @@ const Button = defineStyleConfig({
             backgroundColor: "var(--external-colors-secondary-300)",
           },
 
-          color: "var(--color-text-on-secondary)",
+          color: "var(--csv-color-text-on-secondary)",
         };
       }
       return {
-        color: "var(--color-text-on-primary)",
+        color: "var(--csv-color-text-on-primary)",
         _hover: {
           backgroundColor: "var(--external-colors-primary-300)",
         },

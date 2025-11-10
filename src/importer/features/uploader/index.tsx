@@ -36,8 +36,8 @@ export default function Uploader({ template, skipHeaderRowSelection, onSuccess, 
       _hover={
         theme === "light"
           ? {
-              background: "var(--color-border)",
-              color: "var(--color-text)",
+              background: "var(--csv-color-border)",
+              color: "var(--csv-color-text)",
             }
           : undefined
       }>

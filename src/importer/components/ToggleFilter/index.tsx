@@ -23,7 +23,7 @@ function ToggleFilter({ options, onChange, className }: ToggleFilterProps) {
     if (option.color) {
       return option.color;
     }
-    return selectedOption === option.label ? "var(--color-tertiary)" : "var(--color-text)";
+    return selectedOption === option.label ? "var(--csv-color-tertiary)" : "var(--csv-color-text)";
   };
 
   return (

@@ -6,7 +6,7 @@
     display: flex;
     flex-direction: column;
     height: 100%;
-    gap: var(--m);
+    gap: var(--csv-m);
 
     .tableWrapper {
       display: flex;
@@ -31,23 +31,23 @@
   white-space: nowrap;
 
   & > small {
-    background-color: var(--color-input-background);
+    background-color: var(--csv-color-input-background);
     font-family: monospace;
-    padding: var(--m-xxxxs);
-    border-radius: var(--border-radius-1);
-    font-size: var(--font-size-xs);
+    padding: var(--csv-m-xxxxs);
+    border-radius: var(--csv-border-radius-1);
+    font-size: var(--csv-font-size-xs);
     display: inline-block;
 
     & + small {
-      margin-left: var(--m-xxxxs);
+      margin-left: var(--csv-m-xxxxs);
     }
   }
 }
 .spinner {
-  border: 1px solid var(--color-border);
-  margin-top: var(--m);
-  padding: var(--m);
-  border-radius: var(--border-radius-1);
+  border: 1px solid var(--csv-color-border);
+  margin-top: var(--csv-m);
+  padding: var(--csv-m);
+  border-radius: var(--csv-border-radius-1);
 }
 
 .inputRadio {
@@ -56,7 +56,7 @@
 
 .headingCaption {
   padding: 12px 0 10px 0;
-  color: var(--color-text-secondary);
+  color: var(--csv-color-text-secondary);
   font-weight: 400;
   height: 48px;
   vertical-align: middle;

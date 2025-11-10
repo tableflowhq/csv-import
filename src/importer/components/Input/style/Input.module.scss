@@ -1,11 +1,11 @@
 @import "./mixins.scss";
 
 .container {
-  margin-bottom: var(--m);
+  margin-bottom: var(--csv-m);
   text-align: left;
 
   &:only-child {
-    margin: var(--m-xxs) 0;
+    margin: var(--csv-m-xxs) 0;
   }
 
   &:has(input[disabled]) {
@@ -24,28 +24,28 @@
     text-align: inherit;
     padding: 0;
     font-size: inherit;
-    accent-color: var(--color-primary);
+    accent-color: var(--csv-color-primary);
   }
 }
 
 .label {
   display: inline-block;
-  margin-bottom: var(--m-xxs);
+  margin-bottom: var(--csv-m-xxs);
   cursor: pointer;
   line-height: 1;
   font-weight: 500;
-  font-family: var(--font-family-1);
+  font-family: var(--csv-font-family-1);
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
 }
 
 .inputWrapper {
-  background-color: var(--color-input-background);
-  border-radius: var(--border-radius-2);
+  background-color: var(--csv-color-input-background);
+  border-radius: var(--csv-border-radius-2);
   outline: 1px solid transparent;
-  padding: calc(var(--m-xxs) / 2);
-  border: 1px solid var(--color-border);
+  padding: calc(var(--csv-m-xxs) / 2);
+  border: 1px solid var(--csv-color-border);
   font-weight: 400;
   display: flex;
   align-items: center;
@@ -54,11 +54,11 @@
 
   &:focus-within,
   &:has(.open) {
-    outline-color: var(--color-text);
+    outline-color: var(--csv-color-text);
     z-index: 11;
 
     .icon svg:not([data-stroke="no-stroke"]) path {
-      stroke: var(--color-text);
+      stroke: var(--csv-color-text);
     }
 
     .options {
@@ -68,17 +68,17 @@
 
   &:has(> [error]),
   &.hasError {
-    border-color: var(--color-text-error);
+    border-color: var(--csv-color-text-error);
 
     .icon svg:not([data-stroke="no-stroke"]) path {
-      stroke: var(--color-text-error);
+      stroke: var(--csv-color-text-error);
     }
   }
 
   &:has(> [disabled]) {
-    background-color: var(--color-input-disabled);
-    color: var(--color-input-text-disabled);
-    border-color: var(--color-border-soft);
+    background-color: var(--csv-color-input-disabled);
+    color: var(--csv-color-input-text-disabled);
+    border-color: var(--csv-color-border-soft);
 
     .icon.dropdownIcon {
       cursor: default;
@@ -86,7 +86,7 @@
   }
 
   .icon {
-    padding: 0 var(--m-xxxs);
+    padding: 0 var(--csv-m-xxxs);
     cursor: pointer;
     display: flex;
 
@@ -99,7 +99,7 @@
 
     svg:not([data-stroke="no-stroke"]) path {
       display: block;
-      stroke: var(--color-text-soft);
+      stroke: var(--csv-color-text-soft);
     }
   }
 
@@ -111,22 +111,22 @@
     resize: none;
     width: 100%;
     display: block;
-    padding: calc(var(--m-xxs) / 2);
+    padding: calc(var(--csv-m-xxs) / 2);
     border: none;
     background-color: transparent;
     flex-grow: 1;
-    color: var(--color-text);
+    color: var(--csv-color-text);
     font: inherit;
     font-weight: inherit;
     line-height: inherit;
-    accent-color: var(--color-primary);
+    accent-color: var(--csv-color-primary);
 
     @include placeholder {
-      color: var(--color-text-soft);
+      color: var(--csv-color-text-soft);
     }
 
     option:disabled {
-      color: var(--color-text-soft);
+      color: var(--csv-color-text-soft);
     }
     option:not([value]) {
       display: none;
@@ -138,9 +138,9 @@
   }
 
   select option {
-    background-color: var(--color-input-background);
+    background-color: var(--csv-color-input-background);
     border: none;
-    padding: var(--m);
+    padding: var(--csv-m);
   }
 
   .fluid & {
@@ -148,15 +148,15 @@
   }
 
   .small & {
-    padding: 0 var(--m-xxxs);
+    padding: 0 var(--csv-m-xxxs);
     min-width: auto;
-    border-radius: var(--border-radius-1);
+    border-radius: var(--csv-border-radius-1);
 
     .options {
-      border-radius: var(--border-radius-1);
+      border-radius: var(--csv-border-radius-1);
 
       .option {
-        border-radius: var(--border-radius-1);
+        border-radius: var(--csv-border-radius-1);
       }
     }
   }
@@ -183,27 +183,27 @@
 
   .inner {
     display: flex;
-    background-color: var(--color-input-background);
-    border-radius: var(--border-radius-2);
-    padding: var(--m-xxxxs);
-    outline: 1px solid var(--color-border);
+    background-color: var(--csv-color-input-background);
+    border-radius: var(--csv-border-radius-2);
+    padding: var(--csv-m-xxxxs);
+    outline: 1px solid var(--csv-color-border);
     display: flex;
     flex-direction: column;
-    gap: var(--m-xxxxs);
+    gap: var(--csv-m-xxxxs);
     max-height: calc(100vh - 8px);
     overflow-y: auto;
-    margin-top: var(--m-xxxxs);
+    margin-top: var(--csv-m-xxxxs);
     width: 100%;
   }
 
   .option {
-    padding: var(--m-xxs) var(--m-xxs);
-    border-radius: var(--border-radius-2);
+    padding: var(--csv-m-xxs) var(--csv-m-xxs);
+    border-radius: var(--csv-border-radius-2);
     background-color: transparent;
     border: none;
 
     &[disabled] {
-      color: var(--color-text-soft);
+      color: var(--csv-color-text-soft);
     }
 
     &:not([disabled]) {
@@ -212,36 +212,36 @@
       &:hover,
       &:focus,
       &.selected {
-        background-color: var(--color-background-menu-hover);
+        background-color: var(--csv-color-background-menu-hover);
       }
       &.placeholder {
-        color: var(--color-text-soft);
+        color: var(--csv-color-text-soft);
       }
     }
     .requiredMark {
-      color: var(--color-text-error);
+      color: var(--csv-color-text-error);
     }
     .multipleMark {
-      color: var(--color-text-soft);
-      font-size: var(--font-size-s);
-      background-color: var(--color-background-menu-hover);
-      padding: var(--m-xxxxs) var(--m-xxxs);
-      border-radius: var(--border-radius-1);
-      margin-left: var(--m-xxxs);
+      color: var(--csv-color-text-soft);
+      font-size: var(--csv-font-size-s);
+      background-color: var(--csv-color-background-menu-hover);
+      padding: var(--csv-m-xxxxs) var(--csv-m-xxxs);
+      border-radius: var(--csv-border-radius-1);
+      margin-left: var(--csv-m-xxxs);
     }
   }
 }
 
 .error {
-  color: var(--color-text-error);
-  margin-top: var(--m-xxs);
+  color: var(--csv-color-text-error);
+  margin-top: var(--csv-m-xxs);
   line-height: 1;
   font-weight: 400;
 }
 
 .footer {
-  color: var(--color-text-soft);
-  margin-top: var(--m-xxs);
+  color: var(--csv-color-text-soft);
+  margin-top: var(--csv-m-xxs);
   line-height: 1;
   font-weight: 400;
 }

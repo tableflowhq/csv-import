@@ -2,19 +2,19 @@ $transition: all 0.3s ease-out;
 
 .stepper {
   display: flex;
-  gap: var(--m);
-  margin: var(--m-xs) auto;
+  gap: var(--csv-m);
+  margin: var(--csv-m-xs) auto;
   justify-content: center;
 
   .step {
     display: flex;
-    gap: var(--m-xxs);
+    gap: var(--csv-m-xxs);
     align-items: center;
     transition: $transition;
 
     .badge {
       border-radius: 50%;
-      border: 1px solid var(--color-border);
+      border: 1px solid var(--csv-color-border);
       aspect-ratio: 1;
       width: 2em;
       display: flex;
@@ -24,17 +24,17 @@ $transition: all 0.3s ease-out;
     }
 
     &.active {
-      color: var(--color-primary);
+      color: var(--csv-color-primary);
 
       .badge {
-        background-color: var(--color-primary);
-        color: var(--color-text-on-primary);
+        background-color: var(--csv-color-primary);
+        color: var(--csv-color-text-on-primary);
         border: none;
       }
     }
     &.done {
       .badge {
-        border-color: var(--color-primary);
+        border-color: var(--csv-color-primary);
       }
     }
 
@@ -43,9 +43,9 @@ $transition: all 0.3s ease-out;
         content: "";
         height: 1px;
         width: calc(min(140px, 4vw));
-        background-color: var(--color-border);
+        background-color: var(--csv-color-border);
         border-radius: 2px;
-        margin-right: var(--m-xs);
+        margin-right: var(--csv-m-xs);
       }
     }
   }

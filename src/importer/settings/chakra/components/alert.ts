@@ -3,9 +3,9 @@ import { defineStyleConfig } from "@chakra-ui/styled-system";
 const Alert = defineStyleConfig({
   baseStyle: (props) => ({
     container: {
-      backgroundColor: props.status === "info" ? "var(--color-background-modal)" : "",
-      border: "1px solid var(--color-border)",
-      borderRadius: "var(--border-radius-2)",
+      backgroundColor: props.status === "info" ? "var(--csv-color-background-modal)" : "",
+      border: "1px solid var(--csv-color-border)",
+      borderRadius: "var(--csv-border-radius-2)",
       fontWeight: "400",
     },
     title: {

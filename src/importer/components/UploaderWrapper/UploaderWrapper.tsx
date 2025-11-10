@@ -37,7 +37,7 @@ export default function UploaderWrapper({ onSuccess, setDataError, ...props }: U
   });
 
   return (
-    <Box padding="15px" border="1px solid var(--color-border)" borderRadius="var(--border-radius-2)">
+    <Box padding="15px" border="1px solid var(--csv-color-border)" borderRadius="var(--csv-border-radius-2)">
       <Box
         {...getRootProps()}
         width="100%"
@@ -47,8 +47,8 @@ export default function UploaderWrapper({ onSuccess, setDataError, ...props }: U
         alignItems="center"
         flexDirection="column"
         flex={1}
-        border="2px dashed var(--color-border)"
-        borderRadius="var(--border-radius-2)">
+        border="2px dashed var(--csv-color-border)"
+        borderRadius="var(--csv-border-radius-2)">
         <input {...getInputProps()} />
         {isDragActive ? (
           <Text>{t("Drop your file here")}</Text>
@@ -67,8 +67,8 @@ export default function UploaderWrapper({ onSuccess, setDataError, ...props }: U
               _hover={
                 theme === "light"
                   ? {
-                      background: "var(--color-border)",
-                      color: "var(--color-text)",
+                      background: "var(--csv-color-border)",
+                      color: "var(--csv-color-text)",
                     }
                   : undefined
               }>
