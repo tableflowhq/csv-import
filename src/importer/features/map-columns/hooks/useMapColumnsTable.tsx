@@ -25,14 +25,14 @@ export default function useMapColumnsTable(
 
   const checkSimilarity = (templateColumnKey: string, uploadColumnName: string) => {
     const templateColumnKeyFormatted = templateColumnKey.replace(/_/g, " ");
-    return stringsSimilarity(templateColumnKeyFormatted, uploadColumnName.toLowerCase()) > 0.9;
+    return stringsSimilarity(templateColumnKeyFormatted, String(uploadColumnName).toLowerCase()) > 0.9;
   };
 
   const isSuggestedMapping = (templateColumn: TemplateColumn, uploadColumnName: string) => {
     if (!templateColumn?.suggested_mappings) {
       return false;
     }
-    return templateColumn.suggested_mappings.some((suggestion) => suggestion.toLowerCase() === uploadColumnName.toLowerCase());
+    return templateColumn.suggested_mappings.some((suggestion) => suggestion.toLowerCase() === String(uploadColumnName).toLowerCase());
   };
 
   const [values, setValues] = useState<{ [key: number]: TemplateColumnMapping }>(() => {
